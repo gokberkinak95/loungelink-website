@@ -38,6 +38,9 @@ export default function Page() {
         the nearest airport.
         <b> No payment card data</b> — payments, when they exist, are handled by the
         app store. <b>No advertising identifier</b>, and no third-party analytics SDK.
+        If you installed the app by tapping an Apple Ads ad on the App Store, Apple&apos;s
+        AdServices framework tells us, via RevenueCat, which campaign the install came from
+        (campaign data only; no advertising identifier, no cross-app tracking).
       </p>
 
       <h2>How long we keep it</h2>
