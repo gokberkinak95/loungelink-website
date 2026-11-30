@@ -212,9 +212,12 @@ def main():
             if eksik:
                 bulgular.append("%s Türkçe glifi eksik: %s"
                                 % (os.path.basename(p), "".join(eksik)))
-    except ImportError:
-        print("    ⚠ fontTools yok — 5. ölçü koşmadı (pip install fonttools brotli)")
-        bulgular.append("fontTools yok — glif ölçümü yapılamadı")
+    except ImportError as e:
+        # 30 Kas: fontTools kuruluydu, eksik olan brotli'ydi (woff2 çözücü);
+        # mesaj hangisinin eksik olduğunu söylesin.
+        eksik_paket = "brotli" if "brotli" in str(e).lower() or "Brotli" in str(e) else "fontTools"
+        print("    ⚠ %s yok — 5. ölçü koşmadı (python -m pip install fonttools brotli)" % eksik_paket)
+        bulgular.append("%s yok — glif ölçümü yapılamadı" % eksik_paket)
 
     print("")
     if bulgular:
