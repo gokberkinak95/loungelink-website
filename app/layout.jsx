@@ -11,10 +11,10 @@ export const metadata = {
   // açılınca arama motorunun iki sürümü aynı içeriğin KOPYASI değil
   // ÇEVİRİSİ saymasını sağlayan tek işaret bu.
   alternates: { canonical: "/", languages: { tr: "/", en: "/en" } },
-  title: "LoungeLink — Havalimanı salonunda yalnız beklemeyin",
+  title: "LoungeLink — Lounge'ların sosyal ağı",
   description:
-    "Aynı havalimanında aynı saatlerde bulunan doğrulanmış yolcuları buluşturur. " +
-    "Hangi kartla hangi salona girebileceğinizi ve misafir götürüp götüremeyeceğinizi söyler.",
+    "Lounge'ların sosyal ağı: kartının açtığı lounge'u bul, misafir hakkını paylaş, doğru insanla tanış. " +
+    "Hangi kartla hangi lounge'a girebileceğinizi ve misafir götürüp götüremeyeceğinizi söyler.",
   // 🔴 OG etiketleri BAŞTAN kurulur, sonradan değil. Site paylaşıldığında
   // önizleme boş çıkarsa ilk izlenim kaybedilir ve ikinci şans olmaz.
   //
@@ -30,9 +30,9 @@ export const metadata = {
   // aynı anahtar iki kez yazılınca sonuncusu kazanır ve JS bunu
   // hata saymaz.
   openGraph: {
-    title: "LoungeLink — Aktarmada üç saat, yalnız geçmek zorunda değil",
+    title: "LoungeLink — Lounge'ların sosyal ağı",
     description:
-      "Kartınla hangi salona girebilirsin, misafir götürebilir misin? " +
+      "Kartınla hangi lounge'a girebilirsin, misafir götürebilir misin? " +
       "Kartına göre cevap veren lounge kural motoru.",
     url: "/",
     siteName: "LoungeLink",
@@ -45,7 +45,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "LoungeLink — Aktarmada üç saat, yalnız geçmek zorunda değil",
+    title: "LoungeLink — Lounge'ların sosyal ağı",
     images: ["/og.jpg"],
   },
   // 🔴 FAVICON ESKİ LOGOYU GÖSTERİYORDU. Dosya doğruydu (/favicon.png
@@ -106,7 +106,7 @@ export default function RootLayout({ children }) {
               // 10 Kasım — yalnız iOS yayında; Android çıkınca "iOS, Android" ve Play adresi eklenir.
               operatingSystem: "iOS", downloadUrl: APP_STORE_URL, installUrl: APP_STORE_URL,
               offers: { "@type": "Offer", price: "0", priceCurrency: "TRY" },
-              description: "Aynı havalimanında aynı saatlerde bulunan doğrulanmış yolcuları buluşturur; kartına göre hangi salona misafir götürebileceğini söyler." },
+              description: "Aynı havalimanında aynı saatlerde bulunan doğrulanmış yolcuları buluşturur; kartına göre hangi lounge'a misafir götürebileceğini söyler." },
           ],
         }) }} />
         {children}

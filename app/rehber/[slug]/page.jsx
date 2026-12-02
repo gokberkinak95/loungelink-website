@@ -24,7 +24,7 @@ export const questionOf = (c, a) =>
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const e = findEntry(slug);
-  if (!e) return { title: "Salon Rehberi — LoungeLink" };
+  if (!e) return { title: "Lounge Rehberi — LoungeLink" };
   const c = CARDS[e.card], a = AIRPORTS[e.airport];
   // 🔴 BAŞLIK ARAMA SORUSUNUN KENDİSİ OLMALI. İnsanlar
   // "Elite Plus misafir götürebilir mi" diye arıyor; başlık da
@@ -62,7 +62,7 @@ const V = {
   // 🔴 v0.17 §4 — OLUMSUZU GÜCE ÇEVİR. "GEÇERLİ DEĞİL" bir kapıyı
   // kapatır ve ziyaretçiyi durdurur; "BAŞKA SALON GEREKİR" aynı
   // gerçeği söyler ama okuyucuyu bir sonraki adıma taşır.
-  no: { c: "var(--ink)", bg: "var(--bgAlt)", t: "BAŞKA SALON GEREKİR" },
+  no: { c: "var(--ink)", bg: "var(--bgAlt)", t: "BAŞKA LOUNGE GEREKİR" },
 };
 
 export default async function GuidePage({ params }) {
@@ -105,7 +105,7 @@ export default async function GuidePage({ params }) {
 
       <div className="wrap" style={{ maxWidth: 780, padding: "48px 24px 80px" }}>
         <div className="crumb">
-          <a href="/">Ana sayfa</a> › <a href="/rehber">Salon Rehberi</a> › {a.city}
+          <a href="/">Ana sayfa</a> › <a href="/rehber">Lounge Rehberi</a> › {a.city}
         </div>
 
         <div className="eyebrow">{a.name}</div>
@@ -182,19 +182,19 @@ export default async function GuidePage({ params }) {
 
         {/* 🔴 v0.20 — İKİ ROTA BİRBİRİNİ BESLER.
             Bu sayfa HAK sorusuna cevap veriyor ("misafir götürebilir
-            misin"). Salon sorusunun cevabı /kart altında ve oraya giden
+            misin"). Lounge sorusunun cevabı /kart altında ve oraya giden
             tek yol dizindi. Bağlantı olmadan üretilen sayfa öksüz kalır:
             sitemap haber verir, ağırlık taşımaz. */}
         {cardPage && (
           <p className="note" style={{ marginTop: 22 }}>
             {a.city} iç hatlarda hangi salonların olduğu ve kartının orada ne verdiği:{" "}
-            <a href={`/kart/${cardPage.slug}`}>{c.short} ile {a.city} salon listesi</a>
+            <a href={`/kart/${cardPage.slug}`}>{c.short} ile {a.city} lounge listesi</a>
           </p>
         )}
 
         <p style={{ fontSize: 12, color: "var(--muted)", marginTop: 40, lineHeight: 1.6 }}>
-          Bu bilgiler havayolu ve salon işletmecilerinin resmî sayfalarından derlenmiştir ve
-          değişebilir. Kapıdaki son karar her zaman salona aittir.
+          Bu bilgiler havayolu ve lounge işletmecilerinin resmî sayfalarından derlenmiştir ve
+          değişebilir. Kapıdaki son karar her zaman lounge'a aittir.
         </p>
       </div>
     </>

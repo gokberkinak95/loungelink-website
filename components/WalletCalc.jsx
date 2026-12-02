@@ -48,7 +48,7 @@ const KARTLAR = [
     // eritmek, bildiğimizi de bilmiyormuş gibi göstermek demekti —
     // "bilmediğimizi söylerken bildiğimizi de çöpe atmayalım".
     baslik: "Her uçuşta ailen veya bir misafir.",
-    not: "THY, Elite ve Elite Plus için her seferde “aile bireyi veya bir misafir” hakkı tanıyor — kural motoru bunu salon salon modelliyor. Yayınlanmayan tek şey yıllık toplam sınır; o yüzden burada bir üst sayı uydurmuyoruz. Uygulamada kendi kullanımını girip takip edebilirsin.",
+    not: "THY, Elite ve Elite Plus için her seferde “aile bireyi veya bir misafir” hakkı tanıyor — kural motoru bunu her lounge için ayrı modelliyor. Yayınlanmayan tek şey yıllık toplam sınır; o yüzden burada bir üst sayı uydurmuyoruz. Uygulamada kendi kullanımını girip takip edebilirsin.",
   },
   {
     k: "pp_standard",
@@ -237,7 +237,7 @@ export default function WalletCalc() {
         <strong>Kullanmadığın hakkı, hakkın olmayan yerde misafir olma hakkına çevir.</strong>
         <span>
           Birini ağırladığında kredi kazanırsın; o krediyle hakkın olmayan bir
-          salonda sen misafir olursun.
+          lounge'da sen misafir olursun.
         </span>
         <a href="/#indir" className="btn-gold">{SITE.indirCta}</a>
       </div>

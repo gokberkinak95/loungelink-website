@@ -18,25 +18,25 @@ export function GET() {
     "# LoungeLink",
     "",
     "> LoungeLink, havalimanında aynı saatlerde bulunan doğrulanmış yolcuları buluşturan bir mobil uygulamadır. iPhone sürümü App Store'da yayında; Android (Google Play) sürümü hazırlanıyor. " +
-      "Kredi kartı, havayolu statüsü ya da lounge üyeliği sayesinde misafir hakkı olan yolcular (host) ile salona misafir olarak " +
-      "girmek isteyen yolcuları eşleştirir; kural motoru hangi kartla hangi salona girilebileceğini ve misafir götürülüp " +
+      "Kredi kartı, havayolu statüsü ya da lounge üyeliği sayesinde misafir hakkı olan yolcular (host) ile lounge'a misafir olarak " +
+      "girmek isteyen yolcuları eşleştirir; kural motoru hangi kartla hangi lounge'a girilebileceğini ve misafir götürülüp " +
       "götürülemeyeceğini söyler. LoungeLink lounge erişimi satmaz ve hiçbir lounge işletmecisiyle bağlantılı değildir; " +
-      "salona giriş kararı her zaman salonundur.",
+      "lounge'a giriş kararı her zaman lounge'undur.",
     "",
     "## Temel sayfalar",
     `- [Ana sayfa](${B}/): ürünün nasıl çalıştığı`,
     `- [App Store](${APP_STORE_URL}): LoungeLink iPhone uygulamasını indir (ücretsiz)`,
     `- [Ayrıcalıklar ve planlar](${B}/ayricaliklar): Yolcu, Sık Uçan ve Jetset planları; host kazancı, LoungePuan ve ödüller`,
     `- [Sık sorulan sorular](${B}/sss)`,
-    `- [Salon rehberi](${B}/rehber): kart ve havalimanına göre misafir hakkı`,
-    `- [Kart sayfaları](${B}/kartlar): Türkiye havalimanlarında kartına göre girebileceğin salonlar`,
+    `- [Lounge rehberi](${B}/rehber): kart ve havalimanına göre misafir hakkı`,
+    `- [Kart sayfaları](${B}/kartlar): Türkiye havalimanlarında kartına göre girebileceğin lounge'lar`,
     `- [Destek](${B}/destek) · [Hesap silme](${B}/hesap-sil)`,
     `- [Gizlilik](${B}/gizlilik) · [Kullanım koşulları](${B}/kosullar)`,
     `- [English](${B}/en): product summary in English`,
     "",
     "## Sık sorulan sorular",
     ...FAQ.flatMap((f) => [`### ${duz(f.q)}`, duz(f.a), ""]),
-    "## Salon rehberi",
+    "## Lounge rehberi",
     ...ENTRIES.map((e) => `- [${questionOf(CARDS[e.card], AIRPORTS[e.airport])}](${B}/rehber/${slugOf(e)})`),
     "",
     "## Kart sayfaları",

@@ -34,15 +34,15 @@ const CARDS = [
     // "sende bu hak yok" olan ziyaretçi kalmaz. Bilgi eksiltmiyoruz:
     // kartın NE VERDİĞİNİ önce söylüyoruz, sınırı ikinci cümlede.
     tk:  { v: "self", t: "İç hatta ücretsiz girersin",
-           d: "Kendi girişin iç hat salonlarında ücretsiz. Yanına birini alacaksan Elite ve üstü kartlar misafir hakkı veriyor — LoungeLink tam burada devreye giriyor. Misafirin de aynı havayolu firmasıyla uçuyor olmalı — kural motoru bunu eşleşmeden önce kontrol ediyor." },
+           d: "Kendi girişin iç hat lounge'larında ücretsiz. Yanına birini alacaksan Elite ve üstü kartlar misafir hakkı veriyor — LoungeLink tam burada devreye giriyor. Misafirin de aynı havayolu firmasıyla uçuyor olmalı — kural motoru bunu eşleşmeden önce kontrol ediyor." },
     sa:  { v: "self", t: "İç hatta ücretsiz girersin",
-           d: "Dış hat salonları için resmî tabloda Classic Plus tanımlı değil. Yine de o salonda oturabilirsin: hakkı olan biri seni misafir olarak alabilir." } },
+           d: "Dış hat lounge'ları için resmî tabloda Classic Plus tanımlı değil. Yine de o lounge'da oturabilirsin: hakkı olan biri seni misafir olarak alabilir." } },
   { k: "SAG", label: "Star Alliance Gold",
     tk:  { v: "yes", t: "Bir misafir", d: "2021'den beri misafirin AYNI UÇAKTA olması zorunlu. Misafirin de aynı havayolu firmasıyla uçuyor olmalı — kural motoru bunu eşleşmeden önce kontrol ediyor." },
     sa:  { v: "yes", t: "Bir misafir", d: "Misafirin aynı uçakta olmalı." } },
   { k: "PP", label: "Priority Pass",
     tk:  { v: "self", t: "iGA ve Primeclass'ta girersin",
-           d: "Priority Pass IST'te iGA salonlarında geçerli; THY'nin kendi salonu programa dahil değil. Hangi salonun hangi kartı aldığını uygulama tek tek biliyor." },
+           d: "Priority Pass IST'te iGA lounge'larında geçerli; THY'nin kendi lounge'u programa dahil değil. Hangi lounge'un hangi kartı aldığını uygulama tek tek biliyor." },
     sa:  { v: "self", t: "iGA ve Primeclass'ta girersin",
            d: "Plan ne olursa olsun misafir ücretsiz dahil değil, kapıda tarifeden girer. Tutarı da yazıyoruz ki kapıda sürpriz olmasın." } },
 ];
@@ -128,7 +128,7 @@ export default function RuleDemo() {
       {/* v0.18 — sayılar salon kataloğundan; "havalimanı" artık rehber
           sayfası sayısını değil GERÇEK kapsamı söylüyor. */}
       <div className="demo-foot">
-        Kaynak: Türk Hava Yolları resmî lounge kuralları · {COUNTS.lounges} salon
+        Kaynak: Türk Hava Yolları resmî lounge kuralları · {COUNTS.lounges} lounge
         · {COUNTS.airports} havalimanı · {COUNTS.cards} kart programı
         · {COUNTS.pages} kural sayfası
       </div>

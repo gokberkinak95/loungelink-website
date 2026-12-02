@@ -157,7 +157,7 @@ export default function HostEarn() {
           <em>Sık Uçan ve Jetset: 1 ağırlama = 1 kredi</em>
           <p>
             Bir misafir isteği {ISTEK_MALIYETI} kredi tutuyor. Yani bir kez
-            ağırladığında, hakkın <i>olmayan</i> bir salonda bir kez sen misafir
+            ağırladığında, hakkın <i>olmayan</i> bir lounge'da bir kez sen misafir
             olabilirsin — İstanbul&apos;da paylaştığın koltuk, Bangkok&apos;ta
             sana kapı açıyor. Ücretsiz Yolcu planında ilk ağırlaman 1 kredi;
             30 gün içinde {HEDIYE_ESIK} kişi ağırlarsan Sık Uçan 1 ay bizden.

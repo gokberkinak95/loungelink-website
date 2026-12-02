@@ -19,11 +19,11 @@ import { APP_STORE_URL } from "../../lib/magaza";
 // BİR METNİ ÇEVİRMEK, RİSKİ DE İKİ KEZ YAYINLAMAKTIR."
 // ============================================================================
 export const metadata = {
-  title: "LoungeLink — your card's unused lounge guest right, shared",
+  title: "LoungeLink — The social network of airport lounges",
   description:
-    "Your credit card or airline status includes a lounge guest right that " +
-    "expires. LoungeLink introduces you to a traveller at the same airport " +
-    "who cannot get in — and tells you, before the door, whether the rule holds.",
+    "The social network of airport lounges. Find the lounges your card opens, " +
+    "share your guest right and meet the right person: a conversation, a business " +
+    "contact or a travel companion. The rule engine tells you, before the door, whether entry holds.",
   alternates: { canonical: "/en", languages: { tr: "/", en: "/en" } },
 };
 
@@ -41,7 +41,8 @@ const ADIMLAR = [
 export default function Page() {
   return (
     <main className="legal">
-      <h1>Your card&rsquo;s unused lounge right, shared well</h1>
+      <h1>The social network of airport lounges</h1>
+      <p className="legal-lead"><i>Where lounges meet people. Same lounge, the right person.</i></p>
       <p className="legal-lead">
         Your credit card or airline status includes a guest right, and it expires
         at the end of the year. At the same airport, at the same hour, there is a

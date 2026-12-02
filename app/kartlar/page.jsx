@@ -31,7 +31,7 @@ export const metadata = {
   alternates: { canonical: "/kartlar" },
   openGraph: {
     title: "Kartın ne veriyor, kuralı ne diyor?",
-    description: `Hak hesaplayıcı ve dokuz programın misafir kuralı. Salon rehberi: dünyada ${LOUNGE_COUNTS.lounges} salon.`,
+    description: `Hak hesaplayıcı ve dokuz programın misafir kuralı. Lounge rehberi: dünyada ${LOUNGE_COUNTS.lounges} lounge.`,
     url: "/kartlar",
     siteName: "LoungeLink",
     locale: "tr_TR",
@@ -56,23 +56,23 @@ export default function CardsIndex() {
         <h1 className="sayfa-h1">Kartın ne veriyor, kuralı ne diyor?</h1>
         <p className="lead" style={{ marginTop: 14, maxWidth: 640 }}>
           Önce hakkının ne ettiğini gör, sonra programının misafir kuralını oku.
-          Hangi havalimanında hangi salona girdiğin Salon rehberinde.
+          Hangi havalimanında hangi lounge'a girdiğin Lounge rehberinde.
         </p>
         <nav className="sayfa-duraklar" aria-label="Bu sayfada">
           <a href="#hesapla">Hakkın ne ediyor?</a>
           <a href="#programlar">Programların kuralı</a>
-          <a href="/rehber">Salon rehberi →</a>
+          <a href="/rehber">Lounge rehberi →</a>
         </nav>
         <div className="dz-dunya">
           <div>
-            <b>Türkiye&apos;de kart kart, dünyada salon salon.</b>
+            <b>Türkiye&apos;de kart kart, dünyada tek tek lounge.</b>
             <p>
               Türkiye&apos;deki {AIRPORT_COUNT} havalimanında kartının her terminaldeki cevabı hazır.
               Yurt dışında {LOUNGE_COUNTS.abroadCountries} ülkede {LOUNGE_COUNTS.abroadAirports} havalimanı,
-              {" "}{LOUNGE_COUNTS.abroadLounges} salon kataloğumuzda.
+              {" "}{LOUNGE_COUNTS.abroadLounges} lounge kataloğumuzda.
             </p>
           </div>
-          <a className="beat" href="/rehber">Salon rehberini aç <span>→</span></a>
+          <a className="beat" href="/rehber">Lounge rehberini aç <span>→</span></a>
         </div>
       </header>
 
@@ -120,11 +120,11 @@ export default function CardsIndex() {
             <b>Havalimanını aç, kartını seç.</b>
             <p>
               Aynı kart iç hatta ve dış hatta farklı sonuç verir. Classic Plus iç hat
-              salonuna ücretsiz girer, dış hatta tanımlı bir hakkı yoktur. Her
-              havalimanında terminal terminal cevap Salon rehberinde.
+              lounge'una ücretsiz girer, dış hatta tanımlı bir hakkı yoktur. Her
+              havalimanında terminal terminal cevap Lounge rehberinde.
             </p>
           </div>
-          <a className="beat" href="/rehber">Salon rehberine git <span>→</span></a>
+          <a className="beat" href="/rehber">Lounge rehberine git <span>→</span></a>
         </div>
         <p style={{ fontSize: 12, color: "var(--muted)", marginTop: 16, lineHeight: 1.6 }}>
           {SOURCE_NOTE}

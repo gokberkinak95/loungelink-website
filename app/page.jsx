@@ -126,7 +126,7 @@ export default function Home() {
         <a href="#kural-motoru" className="hero-kanit rise-gec" aria-label="Kartını sor — canlı kural motoru">
           <div className="kanit-bas"><span>KARTINI SOR</span><span className="kanit-yer">IST · İstanbul Havalimanı · THY seferi</span></div>
           <div className="kanit-satir"><div>Miles&amp;Smiles · Elite Plus<small>ailen veya bir misafir</small></div><span className="roz roz-ok">Misafir ücretsiz</span></div>
-          <div className="kanit-satir"><div>Priority Pass<small>iGA ve Primeclass salonları</small></div><span className="roz roz-uc">Misafir ücretli girer</span></div>
+          <div className="kanit-satir"><div>Priority Pass<small>iGA ve Primeclass lounge'ları</small></div><span className="roz roz-uc">Misafir ücretli girer</span></div>
           <div className="kanit-satir"><div>Miles&amp;Smiles · Classic Plus<small>iç hat · misafir hakkı yok</small></div><span className="roz roz-kendin">Yalnız kendin girersin</span></div>
         </a>
         <div className="hero-ipucu" aria-hidden="true">↓ NASIL ÇALIŞIR</div>
@@ -140,7 +140,7 @@ export default function Home() {
             <h2>Kapıda alınıp alınmayacağını{"\n"}sen başvurmadan söyler.</h2>
             <p className="hero-baglanti">{SITE.heroBaglanti}</p>
             <p className="hero-pos">
-              LoungeLink bir pazar yeri değil — bir <b>salon hakkı cüzdanı</b>.
+              LoungeLink bir pazar yeri değil — bir <b>lounge hakkı cüzdanı</b>.
               İçinde bir pazar yeri var.
             </p>
             <div className="hero-stats">
@@ -193,7 +193,7 @@ export default function Home() {
             </div>
           </div>
           {/* v0.69.3 — akışın (uçuşunu yaz → eşleş → salonda buluş) doğal devamı salonu görmek */}
-          <a className="beat" href="#kapsam">Havalimanını seç, salonu gör <span>→</span></a>
+          <a className="beat" href="#kapsam">Havalimanını seç, lounge'u gör <span>→</span></a>
         </div>
       </section>
 
@@ -207,7 +207,7 @@ export default function Home() {
           <div className="eyebrow">{BOLUM.kapsam.eyebrow}</div>
           <h2>{BOLUM.kapsam.h2}</h2>
           <Coverage />
-          <a className="beat" href="/rehber">Salon rehberini aç <span>→</span></a>
+          <a className="beat" href="/rehber">Lounge rehberini aç <span>→</span></a>
         </div>
       </section>
 
@@ -358,7 +358,7 @@ export default function Home() {
           {/* v0.69 — ana sayfadan taşınan içeriğin sayfaları alt bilgide de. */}
           <nav className="foot-nav" aria-label="Sayfalar">
             <a href="/kartlar">Kartlar ve kurallar</a>
-            <a href="/rehber">Salon rehberi</a>
+            <a href="/rehber">Lounge rehberi</a>
             <a href="/ayricaliklar">Ayrıcalıklar ve üyelik</a>
             <a href="/sss">SSS</a>
           </nav>
@@ -382,7 +382,7 @@ export default function Home() {
         </div>
         <div className="wrap" style={{ marginTop: 22, fontSize: 11.5, color: "var(--muted)" }}>
           © {new Date().getFullYear()} LoungeLink · Kural bilgileri resmî kaynaklardan derlenmiştir;
-          kapıdaki son karar salona aittir.
+          kapıdaki son karar lounge'a aittir.
         </div>
       </footer>
     </>

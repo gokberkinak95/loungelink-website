@@ -32,7 +32,7 @@ const TARAF = {
     // v0.69.2 (Gökberk) — host panosu yerine EŞLEŞME ANI: kemerin altında
     // iki koltuk; başlığın "yanındaki koltuk" cümlesinin görüntüsü.
     ekran: { shot: "/screens/ss-eslesti.jpg", shotW: 480, shotH: 1039,
-             shotAlt: "LoungeLink eşleşme ekranı: Eşleştiniz — Deniz K. seni salona alıyor, TAV Primeclass" },
+             shotAlt: "LoungeLink eşleşme ekranı: Eşleştiniz — Deniz K. seni lounge'a alıyor, TAV Primeclass" },
     derin: { href: "/ayricaliklar", label: "Ağırlayınca ne kazanırsın" },
   },
   misafir: {
@@ -41,7 +41,7 @@ const TARAF = {
     kartlar: [TRUST[1], TRUST[2], TRUST[5]],
     ekran: SECTIONS[0],
     // v0.69.3 — kartı OLMAYAN kişiye kart sayfası değil salonlar ve kapıyı açanlar
-    derin: { href: "/rehber", label: "Salonları ve kapıyı açabilecekleri gör" },
+    derin: { href: "/rehber", label: "Lounge'ları ve kapıyı açabilecekleri gör" },
   },
 };
 

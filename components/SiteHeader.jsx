@@ -30,7 +30,7 @@ const NAV = [
   // kazanç + abonelik var.
   // v0.69.3 — /kart/… sayfalarının evi artık Salon rehberi (akordeondan açılıyor).
   { href: "/kartlar", label: "Kartlar ve kurallar", yol: /^\/kartlar/ },
-  { href: "/rehber", label: "Salon rehberi", yol: /^\/(rehber|kart\/)/ },
+  { href: "/rehber", label: "Lounge rehberi", yol: /^\/(rehber|kart\/)/ },
   { href: "/ayricaliklar", label: "Ayrıcalıklar ve üyelik", yol: /^\/ayricaliklar/ },
   { href: "/sss", label: "SSS", yol: /^\/sss/ },
 ];

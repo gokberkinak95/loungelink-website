@@ -66,7 +66,7 @@ function TrEk({ ek }) {
           <h4>Kartınla bu terminalde</h4>
           {ek.kartlar.map((k) => (
             <div key={k.etiket} className="dz-kart-sat">
-              <span className="dz-kart-et">{k.etiket} · {k.salon} salon</span>
+              <span className="dz-kart-et">{k.etiket} · {k.salon} lounge</span>
               <div className="dz-dugmeler">
                 {k.dugmeler.map((d) => <a key={d.href} href={d.href} className="card-chip">{d.ad}</a>)}
               </div>
@@ -133,7 +133,7 @@ export default function KapsamDizini({ trEk = {} }) {
       <div className="dz-sayilar" aria-label="Katalog kapsamı">
         <div><b>{c.countries}</b><span>ülke</span></div>
         <div><b>{c.airports}</b><span>havalimanı</span></div>
-        <div><b>{c.lounges}</b><span>salon</span></div>
+        <div><b>{c.lounges}</b><span>lounge</span></div>
       </div>
 
       <div className="taraf-sec dz-sekme" role="tablist" aria-label="Kapsam">
@@ -150,19 +150,19 @@ export default function KapsamDizini({ trEk = {} }) {
       {/* TÜRKİYE — salonlar + kart kart kural sayfaları var */}
       <div id="dz-panel-tr" role="tabpanel" aria-labelledby="dz-tr" hidden={sekme !== "tr"}>
         <p className="dz-not">
-          {c.trAirports} havalimanında {c.trLounges} salon. Havalimanını aç: salonlar, kartının o
-          terminalde hangi salona girdiği ve misafirini götürüp götüremeyeceğin tek yerde.
+          {c.trAirports} havalimanında {c.trLounges} lounge. Havalimanını aç: lounge'lar, kartının o
+          terminalde hangi lounge'a girdiği ve misafirini götürüp götüremeyeceğin tek yerde.
         </p>
         {TR_AIRPORTS.map((a) => (
           <details className="acc" key={a.code}>
             <summary>
               <h3>{a.name}</h3>
-              <span className="acc-say">{a.code} · {a.lounges.length} salon</span>
+              <span className="acc-say">{a.code} · {a.lounges.length} lounge</span>
               <span className="acc-ok" aria-hidden="true" />
             </summary>
             <div className="acc-ic">
               <div className="dz-alt">{a.city} · iç hat {a.lounges.filter((l) => inScope(l, "domestic")).length} · dış hat {a.lounges.filter((l) => inScope(l, "international")).length}</div>
-              <h4 className="dz-ek-bas">Salonlar</h4>
+              <h4 className="dz-ek-bas">Lounge'lar</h4>
               <Salonlar a={a} />
               <TrEk ek={trEk[a.code]} />
             </div>
@@ -174,14 +174,14 @@ export default function KapsamDizini({ trEk = {} }) {
       <div id="dz-panel-yd" role="tabpanel" aria-labelledby="dz-yd" hidden={sekme !== "yd"}>
         <p className="dz-not">
           {c.abroadCountries} ülkede {c.abroadAirports} havalimanı, {c.abroadLounges} salon: hangi
-          havalimanında hangi salon, hangi terminalde. Kart kart kural sayfaları bugün
+          havalimanında hangi lounge, hangi terminalde. Kart kart kural sayfaları bugün
           Türkiye&apos;deki {c.trAirports} havalimanı için; uçuşunu uygulamaya yazdığında o
-          havalimanının salonları önüne gelir.
+          havalimanının lounge'ları önüne gelir.
         </p>
         <label className="dz-ara">
           <span className="sr-only">Yurt dışında ara</span>
           <input type="search" value={ara} onChange={(e) => setAra(e.target.value)}
-                 placeholder="Havalimanı, şehir, ülke ya da salon ara" autoComplete="off" />
+                 placeholder="Havalimanı, şehir, ülke ya da lounge ara" autoComplete="off" />
         </label>
         {q && <p className="dz-sonuc" role="status">{bulunan ? `${bulunan} havalimanı bulundu` : "Bu aramayla eşleşen havalimanı yok."}</p>}
 
@@ -190,7 +190,7 @@ export default function KapsamDizini({ trEk = {} }) {
                    hidden={!q && !hepsi && i >= ONDE}>
             <summary>
               <h3>{g.ulke}</h3>
-              <span className="acc-say">{g.list.length} havalimanı · {g.salon} salon</span>
+              <span className="acc-say">{g.list.length} havalimanı · {g.salon} lounge</span>
               <span className="acc-ok" aria-hidden="true" />
             </summary>
             <div className="acc-ic">

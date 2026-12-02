@@ -3092,8 +3092,10 @@ footer a { color: var(--goldText); }
       (box-shadow ile; mührün "çerçeve yok" kuralı `border` içindir).
    ──────────────────────────────────────────────────────────────────────── */
 :root {
-  --kart-golge: 0 1px 2px rgba(13,27,42,.05), 0 10px 26px -8px rgba(13,27,42,.12), 0 0 0 1px rgba(13,27,42,.05);
-  --kart-golge-yuksek: 0 2px 4px rgba(13,27,42,.05), 0 18px 40px -12px rgba(13,27,42,.18), 0 0 0 1px rgba(13,27,42,.05);
+  /* 0.76: beyaz kart fildisi zeminde kayboluyordu (Gokberk, 2 Ara 2026):
+     golge bir kademe derin + altin tonlu ince halka. */
+  --kart-golge: 0 1px 3px rgba(13,27,42,.10), 0 16px 36px -12px rgba(13,27,42,.30), 0 0 0 1px rgba(138,114,71,.20);
+  --kart-golge-yuksek: 0 2px 6px rgba(13,27,42,.10), 0 26px 52px -16px rgba(13,27,42,.34), 0 0 0 1px rgba(138,114,71,.22);
   --yildiz-tozu:
     radial-gradient(1.2px 1.2px at 12% 18%, rgba(255,255,255,.55), transparent 60%),
     radial-gradient(1px 1px at 28% 64%, rgba(255,255,255,.35), transparent 60%),

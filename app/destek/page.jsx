@@ -29,7 +29,7 @@ const KONULAR = [
    "KVKK kapsamındaki taleplerini aşağıdaki adrese yazabilirsin; en geç 30 gün " +
    "içinde dönüş yapıyoruz.", "/aydinlatma"],
   ["Kural motoru bana yanlış cevap verdi",
-   "Salon kuralları haber verilmeden değişebilir. Uygulamadaki “Haber ver” ile " +
+   "Lounge kuralları haber verilmeden değişebilir. Uygulamadaki “Haber ver” ile " +
    "bildirdiğinde kaydı elden geçiriyoruz — kural kaynağını da gösteriyoruz.", "/rehber"],
 ];
 

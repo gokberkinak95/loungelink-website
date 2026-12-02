@@ -47,15 +47,15 @@ export default function Coverage({ limit = 12 }) {
       {/* 🔴 20 AĞUSTOS — KESİN SAYI YERİNE ALT SINIR.
           Gökberk: "eksik kaldığımız yerler olabilir ya da yanlış; sayı
           vermek yerine bu tarz bir ifade daha doğru olur."
-          Haklı ve bu bir pazarlama tercihinden fazlası: "48 salon" demek
-          49. salonu bulan kullanıcıya "eksikmiş" dedirtir; "40+" demek
+          Haklı ve bu bir pazarlama tercihinden fazlası: "48 lounge" demek
+          49. lounge'u bulan kullanıcıya "eksikmiş" dedirtir; "40+" demek
           katalog büyüdükçe DOĞRU KALMAYA devam eder. Sayılar yine
           veritabanından geliyor, yalnız aşağı yuvarlanıyor — uydurma
           değil, ihtiyatlı. */}
       <p className="cover-lead">
         Türkiye&apos;de <b>{Math.floor(c.trAirports / 5) * 5}+ havalimanı</b>,{" "}
-        <b>{Math.floor(c.trLounges / 10) * 10}+ salon</b> kataloğumuzda.
-        Havalimanını aç, hangi salonun iç hatta hangisinin dış hatta
+        <b>{Math.floor(c.trLounges / 10) * 10}+ lounge</b> kataloğumuzda.
+        Havalimanını aç, hangi lounge'un iç hatta hangisinin dış hatta
         olduğunu gör — kartının orada ne verdiğini kural motoru söyler.
       </p>
 
@@ -70,7 +70,7 @@ export default function Coverage({ limit = 12 }) {
               <summary>
                 <span className="mono cover-code">{a.code}</span>
                 <span className="cover-name">{a.name}</span>
-                <span className="cover-n">{a.lounges.length} salon</span>
+                <span className="cover-n">{a.lounges.length} lounge</span>
               </summary>
               <div className="cover-body">
                 <Grup baslik="İç hat" list={s.domestic} />
@@ -85,9 +85,9 @@ export default function Coverage({ limit = 12 }) {
           liste ana pazarı gömer. Ama sayı somut ve doğrulanabilir. */}
       <p className="cover-more">
         Yurt dışında da <b>{Math.floor(c.abroadCountries / 10) * 10}+ ülkede
-        {" "}{Math.floor(c.abroadLounges / 10) * 10}+ salon</b> kataloğumuzda ve
+        {" "}{Math.floor(c.abroadLounges / 10) * 10}+ lounge</b> kataloğumuzda ve
         liste büyümeye devam ediyor. Uçuşunu yazdığın anda o havalimanının
-        salonları da önüne gelir.
+        lounge'ları da önüne gelir.
       </p>
     </div>
   );

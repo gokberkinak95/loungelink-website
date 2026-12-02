@@ -41,7 +41,7 @@ export async function generateMetadata({ params }) {
     ? ` (${first.terminal})` : "";
   const desc =
     `${CARDS[p.card].label} · ${p.airport.city} ${SCOPES[p.scope].label} · katalogda ` +
-    `${p.lounges.length} salon, ${p.airline.length} tanesi Turkish Airlines işletmeli. ` +
+    `${p.lounges.length} lounge, ${p.airline.length} tanesi Turkish Airlines işletmeli. ` +
     `${first.name}${firstTerm} dahil. ${p.headline}.`;
   return {
     title: `${q} — LoungeLink`,
@@ -65,7 +65,7 @@ const V = {
   yes: { c: "var(--green)", bg: "rgba(237,230,218,.06)", t: "MİSAFİR GÖTÜREBİLİRSİN" },
   self_only: { c: "var(--muted)", bg: "var(--bgAlt)", t: "YALNIZ KENDİN" },
   paid: { c: "var(--amber)", bg: "rgba(160,143,115,.08)", t: "ÜCRETLİ" },
-  no: { c: "var(--ink)", bg: "var(--bgAlt)", t: "BAŞKA SALON GEREKİR" },
+  no: { c: "var(--ink)", bg: "var(--bgAlt)", t: "BAŞKA LOUNGE GEREKİR" },
 };
 
 // Salon listesi bloğu. Salon adı ve terminal katalogdan birebir gelir;
@@ -139,7 +139,7 @@ export default async function CardPage({ params }) {
 
       <div className="wrap" style={{ maxWidth: 780, padding: "48px 24px 80px" }}>
         <div className="crumb">
-          <a href="/">Ana sayfa</a> › <a href="/rehber">Salon rehberi</a> › {p.airport.city}
+          <a href="/">Ana sayfa</a> › <a href="/rehber">Lounge rehberi</a> › {p.airport.city}
         </div>
 
         <div className="eyebrow">{p.airport.name} · {sc.label}</div>
@@ -148,14 +148,14 @@ export default async function CardPage({ params }) {
         {/* SAYI ÖNCE. Ziyaretçinin ilk gördüğü şey kaç salon olduğu ve
             kaçının kartını doğrudan tanıdığı — sıfat değil, sayı. */}
         <p className="lead" style={{ marginTop: 16 }}>
-          {p.airport.name} {sc.word} katalogumuzda {p.lounges.length} salon kayıtlı;
+          {p.airport.name} {sc.word} katalogumuzda {p.lounges.length} lounge kayıtlı;
           {" "}{p.airline.length} tanesi Turkish Airlines işletmeli,
-          {" "}{p.independent.length} tanesi bağımsız işletmeci salonu.
+          {" "}{p.independent.length} tanesi bağımsız işletmeci lounge'u.
         </p>
 
         {p.airline.length > 0 && (
           <LoungeBlock
-            title="TURKISH AIRLINES SALONLARI"
+            title="TURKISH AIRLINES LOUNGE'LARI"
             tone={v.c}
             line={p.airlineLine}
             list={p.airline}
@@ -168,14 +168,14 @@ export default async function CardPage({ params }) {
             hakkında konuşur — dünya hakkında değil. */}
         {p.airline.length === 0 && (
           <p className="note" style={{ marginTop: 14 }}>
-            Katalogumuzda {p.airport.name} {sc.word} Turkish Airlines işletmeli salon kaydı yok.
-            Buradaki {p.independent.length} salonu bağımsız işletmeciler yürütüyor.
+            Katalogumuzda {p.airport.name} {sc.word} Turkish Airlines işletmeli lounge kaydı yok.
+            Buradaki {p.independent.length} lounge'u bağımsız işletmeciler yürütüyor.
           </p>
         )}
 
         {p.independent.length > 0 && (
           <LoungeBlock
-            title="BAĞIMSIZ İŞLETMECİ SALONLARI"
+            title="BAĞIMSIZ İŞLETMECİ LOUNGE'LARI"
             tone="var(--muted)"
             line={p.independentLine}
             list={p.independent}

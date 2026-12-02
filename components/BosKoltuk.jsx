@@ -9,7 +9,7 @@ const KOLTUK = (x) => `M ${x} 200 L ${x} 156 Q ${x} 142 ${x + 14} 142 L ${x + 76
 export default function BosKoltuk() {
   return (
     <div className="host-koltuk canli isikli" role="img"
-         aria-label="Salonda iki koltuk: biri dolu, diğeri boş; bir misafir gelince boş koltuk altın ışıkla doluyor">
+         aria-label="Lounge'da iki koltuk: biri dolu, diğeri boş; bir misafir gelince boş koltuk altın ışıkla doluyor">
       <svg viewBox="0 0 520 230" aria-hidden="true" focusable="false">
         <defs>
           <radialGradient id="koltukIsik">

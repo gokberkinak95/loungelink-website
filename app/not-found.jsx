@@ -18,7 +18,7 @@ export default function NotFound() {
         aslında şunlardan birini arıyor:
       </p>
       <ul className="legal-list">
-        <li><Link href="/rehber">Salon rehberi</Link> — hangi kartla hangi salona girilir</li>
+        <li><Link href="/rehber">Lounge rehberi</Link> — hangi kartla hangi lounge'a girilir</li>
         <li><Link href="/kartlar">Kartlar</Link> — kartına göre misafir hakkı</li>
         <li><Link href="/destek">Destek</Link> — bir sorun mu var, yaz</li>
         <li><Link href="/">Ana sayfa</Link></li>
