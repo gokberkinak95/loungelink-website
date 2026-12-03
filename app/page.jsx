@@ -10,8 +10,7 @@ import RuleDemo from "../components/RuleDemo";
 // 10 Kasım — bekleme listesi formu _arsiv'e; yerine App Store rozeti + Android haber formu.
 import { AppStoreRozeti, PlayRozeti } from "../components/MagazaRozeti";
 import AndroidHaberForm from "../components/AndroidHaberForm";
-import { APP_STORE_URL, ANDROID_YAYINDA, ELMA } from "../lib/magaza";
-import KurucuSayac from "../components/KurucuSayac";
+import { ANDROID_YAYINDA } from "../lib/magaza";
 import SahneCanlandir from "../components/SahneCanlandir";
 // v0.68 — hareket katmanı (Gökberk onayı · W1–W9). Yeni kütüphane yok: SVG + CSS.
 // v0.69 — W2'nin "Onaylı" mührü ve W9 kurucu çember kaldırıldı (Gökberk); diğerleri yerinde.
@@ -107,17 +106,12 @@ export default function Home() {
             {/* 10 Kasım — iOS yayında: ana çağrı doğrudan App Store'a gider
                 (adres lib/magaza.js). Android kullanıcısı için alttaki tek
                 satır #indir bölümündeki haber formuna iner. */}
-            <OlayLink ad="indir" ozellik={{ yer: "hero", magaza: "app_store" }}
-                      href={APP_STORE_URL} rel="noopener" className="btn-gold btn-elma">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d={ELMA} /></svg>
-              App Store&apos;dan indir
-            </OlayLink>
+            {/* 3 Aralık — hero'daki App Store düğmesi kalktı (Gökberk): iki
+                mağaza var, indirme tek yerde, #indir bölümünde iki rozet.
+                Üst menüdeki "Uygulamayı indir" de oraya iner. */}
             <OlayLink ad="kural_sorusu" ozellik={{ yer: "hero" }}
                       href="/rehber" className="btn-ghost">Kartını sor, cevabı gör</OlayLink>
           </div>
-          <p className="hero-android">
-            Android kullanıyorsan: Google Play sürümü yakında. <a href="#indir">Çıkınca haber al</a>
-          </p>
         </div>
         {/* KANIT KARTI — satırlar RuleDemo'nun kendi verisinden
             (IST · THY seferi). Uydurma cevap yok: Elite Plus misafir
@@ -284,42 +278,25 @@ export default function Home() {
       {/* --- İNDİR (eski BETA) ---
           10 Kasım — iOS App Store'da. Bölüm adı #indir; eski /#beta
           bağlantıları (paylaşılmış linkler) aşağıdaki çapaya iner. */}
-      <section className="section dark-band" id="indir" style={{ textAlign: "center" }}>
+      <section className="section dark-band indir-bolumu" id="indir" style={{ textAlign: "center" }}>
         <span id="beta" className="capa" aria-hidden="true" />
-        <SectionScene kind="horizon" />
+        {/* 3 Aralık — ufuk çizgisi süsü kalktı: liste gidince çizgi rozetlerin
+            ortasından geçiyordu (Gökberk "çizgi var gibi"). */}
         <div className="wrap" style={{ maxWidth: 620 }}>
-          <div className="eyebrow">Şimdi App Store&apos;da</div>
+          <div className="eyebrow">Şimdi App Store&apos;da ve Google Play&apos;de</div>
           <h2>{SITE.closing} <em>{SITE.closingEm}</em></h2>
           <p className="lead" style={{ marginTop: 10 }}>
-            LoungeLink iPhone için yayında. İndirmek ücretsiz; kartını ekle, kural
-            motoru cevabı hemen versin.
+            LoungeLink iPhone ve Android için yayında. İndirmek ücretsiz; kartını ekle,
+            kural motoru cevabı hemen versin.
           </p>
           <div className="magaza-sira">
             <AppStoreRozeti yer="indir_bolumu" />
             {ANDROID_YAYINDA && <PlayRozeti yayinda yer="indir_bolumu" />}
           </div>
-          {/* 🔴 v0.17 — SİTENİN DÖNÜŞÜM NOKTASINDA AYNI CÜMLE İKİ KEZ
-              yazılıydı ("Kurucu Host rozeti kalıcıdır" iki paragrafta).
-              Kopyala-yapıştır artığı, hem de en pahalı yerde: ziyaretçi
-              tam kaydolacakken metnin özensiz olduğunu görüyordu.
-              Yeni metin tekrar etmiyor ve NE ALACAĞINI sayıyor. */}
-          <p className="lead" style={{ marginTop: 44 }}>
-            Kurucu çemberdeki ilk 100 host şunu alır:
-          </p>
-          <ul className="beta-list">
-            {/* 24 Ekim — "İlanların keşifte önce görünür" kaldırıldı: rozet hiçbir sıralamada kullanılmıyor (ölçüldü). */}
-            <li>Kurucu Host rozeti profilinde kalıcı durur — sonradan alınamaz</li>
-            <li>Yeni özellikleri ilk sen denersin, yönünü sen söylersin</li>
-          </ul>
-          <p style={{ fontSize: 13.5, opacity: .75, marginTop: 6 }}>* Rozet bir teşekkürdür; uygulamada ek bir hak ya da öncelik sağlamaz.</p>
-
-          {/* 🔴 v0.29 — CANLI SAYAÇ.
-              "İlk 100 host" cümlesini v0.17'den beri yazıyoruz ama
-              kaçının dolduğunu hiç söylemedik; söylenmeyen bir kontenjan
-              aciliyet üretmez. Sayı `kurucu_cember()`ten geliyor —
-              eşik altındaysa RPC ham sayıyı DÖNDÜRMÜYOR ve bu blok
-              sayfada hiç görünmüyor. Bkz. components/KurucuSayac.jsx */}
-          <KurucuSayac />
+          {/* 3 Aralık — "Kurucu çemberdeki ilk 100 host" listesi ve canlı sayaç
+              kalktı (Gökberk): uygulamayı indiren zaten uygulamada görür; bölüm
+              artık başlık + iki mağaza rozetiyle biter. KurucuSayac bileşeni
+              duruyor, yalnız burada okunmuyor. */}
 
           {/* 🔴 v0.18 — MAILTO GİTTİ, FORM GELDİ.
               Eski yorum "mailto BUGÜN çalışıyor" diyordu; ölçtüğümüzde
@@ -355,13 +332,8 @@ export default function Home() {
               {SITE.footerSlogan} Lounge erişimi satmaz; doğrulanmış yolcuları buluşturur.
             </p>
           </div>
-          {/* v0.69 — ana sayfadan taşınan içeriğin sayfaları alt bilgide de. */}
-          <nav className="foot-nav" aria-label="Sayfalar">
-            <a href="/kartlar">Kartlar ve kurallar</a>
-            <a href="/rehber">Lounge rehberi</a>
-            <a href="/ayricaliklar">Ayrıcalıklar ve üyelik</a>
-            <a href="/sss">SSS</a>
-          </nav>
+          {/* 3 Aralık — sayfa bağlantıları (Kartlar, Rehber, Ayrıcalıklar, SSS)
+              alt bilgiden kalktı (Gökberk): dördü de üst menüde var. */}
           <div className="foot-legal">
             {/* 🔴 v0.34 — BEŞ YASAL METİNDEN İKİSİ FOOTER'DA YOKTU.
                 `/cerez` sayfası vardı ama SİTEDE HİÇBİR YERDEN bağlantı

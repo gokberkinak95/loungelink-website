@@ -3186,6 +3186,14 @@ html, body { overflow-x: clip; }
    Apple rozetinin dili (siyah zemin, açık kıl çizgi, köşeli-yuvarlak) CSS
    ile; Apple görseli siteye bağlanmıyor. Yazı sitenin sans ailesi. Rozet
    bir düğme değil bir mağaza işareti: hap değil, 12px köşe. */
+.magaza-resmi { display: inline-block; line-height: 0; border-radius: 12px; transition: transform .35s var(--ease-lux), filter .35s var(--ease-lux); }
+.magaza-resmi img { height: 60px; width: auto; display: block; }
+.magaza-resmi:hover { transform: translateY(-1px); filter: drop-shadow(0 10px 22px rgba(5,10,20,.35)); }
+.magaza-resmi:focus-visible { outline: 2px solid var(--sampanya); outline-offset: 3px; }
+/* 3 Aralık — indir bölümü artık rozetlerle biter: alt boşluk üstle dengeli, footer'a yakın. */
+.indir-bolumu { padding-bottom: 104px; }
+.indir-bolumu .magaza-sira { margin-top: 34px; }
+@media (max-width: 860px) { .indir-bolumu { padding-bottom: 76px; } }
 .magaza-sira { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
 .magaza-rozet {
   display: inline-flex; align-items: center; gap: 11px;

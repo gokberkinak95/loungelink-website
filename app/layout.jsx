@@ -1,6 +1,6 @@
 import "./globals.css";
 import Olcum from "../components/Olcum";
-import { APP_STORE_ID, APP_STORE_URL } from "../lib/magaza";
+import { APP_STORE_ID, APP_STORE_URL, PLAY_URL } from "../lib/magaza";
 
 export const metadata = {
   metadataBase: new URL("https://loungelink.co"),
@@ -103,8 +103,8 @@ export default function RootLayout({ children }) {
             { "@type": "WebSite", "@id": "https://loungelink.co/#site", url: "https://loungelink.co", name: "LoungeLink",
               inLanguage: "tr", publisher: { "@id": "https://loungelink.co/#org" } },
             { "@type": "SoftwareApplication", name: "LoungeLink", applicationCategory: "TravelApplication",
-              // 10 Kasım — yalnız iOS yayında; Android çıkınca "iOS, Android" ve Play adresi eklenir.
-              operatingSystem: "iOS", downloadUrl: APP_STORE_URL, installUrl: APP_STORE_URL,
+              // 3 Aralık — Android de yayında.
+              operatingSystem: "iOS, Android", downloadUrl: [APP_STORE_URL, PLAY_URL], installUrl: [APP_STORE_URL, PLAY_URL],
               offers: { "@type": "Offer", price: "0", priceCurrency: "TRY" },
               description: "Aynı havalimanında aynı saatlerde bulunan doğrulanmış yolcuları buluşturur; kartına göre hangi lounge'a misafir götürebileceğini söyler." },
           ],

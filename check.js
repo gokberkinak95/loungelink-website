@@ -853,7 +853,8 @@ if (fs.existsSync(OUT)) {
 // ============================================================
 {
   const kontrol = [
-    { dosya: "components/KurucuSayac.jsx", ad: "sayaç" },
+    // 3 Aralık — KurucuSayac sayfadan kalktı, _arsiv'de; nöbet yalnız hikâyelerde.
+    //   Sayaç geri dönerse bu satırı geri ekle (aşağıdaki (c) dosya varsa zaten koşar).
     { dosya: "components/HostStories.jsx", ad: "host hikâyeleri" },
   ];
   for (const k of kontrol) {

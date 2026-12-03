@@ -1,5 +1,5 @@
 import { SITE } from "../../lib/content";
-import { APP_STORE_URL } from "../../lib/magaza";
+import { APP_STORE_URL, PLAY_URL } from "../../lib/magaza";
 
 // ============================================================================
 // 🔴 26 AĞUSTOS — SİTE TEK DİLLİYDİ, UYGULAMA TAM ÇİFT DİLLİ (1352/1352).
@@ -53,8 +53,8 @@ export default function Page() {
       <section style={{ marginTop: 26 }}>
         <h2>Get the app</h2>
         <p>
-          LoungeLink is live for iPhone. <a href={APP_STORE_URL} rel="noopener">Download it free
-          on the App Store</a>. The Android version (Google Play) is coming soon.
+          LoungeLink is live for iPhone and Android. Download it free on
+          the <a href={APP_STORE_URL} rel="noopener">App Store</a> or <a href={PLAY_URL} rel="noopener">Google Play</a>.
         </p>
       </section>
 
